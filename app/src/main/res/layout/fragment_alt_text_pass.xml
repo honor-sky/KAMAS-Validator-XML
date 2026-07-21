@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+
+
+    <!-- text만 있는 경우 (이 경우, 리포팅 하지 않음) -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text = "링키지랩, 접근성팀 화이팅"/>
+
+    <!-- text, contentDescription 같은 경우 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text = "링키지랩, 접근성팀 화이팅"
+        android:contentDescription="링키지랩, 접근성팀 화이팅"/>
+
+    <!-- 클릭 가능한 경우 1  -->
+    <TextView
+        android:id="@+id/clickableTextView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text = "클릭 가능한 첫번째 텍스트 입니다."
+        android:clickable="true"/>
+
+    <!-- 클릭 가능한 경우 1  -->
+    <TextView
+        android:id="@+id/clickableTextView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text = "클릭 가능한 두번째 텍스트 입니다."/>
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="확인"/>
+
+
+    <!-- 대체텍스탁 있는 이미지 버튼  -->
+    <ImageButton
+        android:id="@+id/image_button_square_pass"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:padding="12dp"
+        android:scaleType="fitCenter"
+        android:src="@android:drawable/ic_menu_add"
+        android:contentDescription="추가"
+        android:background="?attr/colorPrimary"
+        app:tint="?attr/colorOnPrimary"
+        android:layout_marginBottom="24dp"/>
+
+
+    <!-- 대체텍스트가 있는 이미지  -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_arrow_right"/>
+
+    <!-- 대체텍스트가 있는 스위치 -->
+    <Switch
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+
+    <!-- 장식용 이미지의 대체텍스트가 숨김 처리된 경우 -->
+
+
+</LinearLayout>

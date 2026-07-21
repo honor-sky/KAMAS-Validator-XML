@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+
+    <!-- 48dp ImageButton -->
+    <ImageButton
+        android:id="@+id/image_button_square_pass"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_favorite_48dp"
+        android:contentDescription="추가"
+        android:background="@android:color/transparent"
+        app:tint="@color/black"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- 48dp 크기의 이미지뷰(아이콘)을 사용해 만든 버튼-->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_favorite_48dp" />
+    </LinearLayout>
+
+    <!-- 24dp 크기의 이미지뷰(아이콘)을 사용했지만 터치영역은 큰 버튼-->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_favorite_24dp" />
+    </LinearLayout>
+
+
+</LinearLayout>

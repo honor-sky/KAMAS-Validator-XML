@@ -12,9 +12,28 @@ class ViewPagerAdapter(
     override fun getItemCount(): Int = 2
 
     override fun createFragment(position: Int): Fragment {
-        return when (position) {
-            0 -> PassFragment.newInstance(title)
-            else -> FailFragment.newInstance(title)
+        return when (title) {
+            "적절한 대체텍스트" -> {
+                if (position == 0) AltTextPassFragment()
+                else AltTextFailFragment()
+            }
+            "명도대비" -> {
+                if (position == 0) ContrastPassFragment()
+                else ContrastFailFragment()
+            }
+            "명확한 지시사항" -> {
+                if (position == 0) InstructionsPassFragment()
+                else InstructionsFailFragment()
+            }
+            "컨트롤 크기와 간격" -> {
+                if (position == 0) ControlSizePassFragment()
+                else ControlSizeFailFragment()
+            }
+            else -> {
+                // 기본값으로 첫 번째 항목의 프래그먼트 반환
+                if (position == 0) AltTextPassFragment()
+                else AltTextFailFragment()
+            }
         }
     }
 }

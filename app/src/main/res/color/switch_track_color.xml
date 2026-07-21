@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 스위치가 켜졌을 때 트랙 (예: 카카오 노랑 #FEE500) -->
+    <item android:state_checked="true" android:color="#FEE500" />
+    <!-- 스위치가 꺼졌을 때 트랙 (예: 연한 연회색) -->
+    <item android:state_checked="false" android:color="#E0E0E0" />
+</selector>

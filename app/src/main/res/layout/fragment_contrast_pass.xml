@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 폰트가 18pt 이상인 큰 글씨 : 3:1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="#001F47"
+            android:layout_marginBottom="16dp"
+            android:gravity="center">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="안녕하세요. (대형 3:1)"
+                android:textSize="28sp"
+                android:textColor="#ffffff"
+                android:textAlignment="center"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <!-- 폰트가 14pt 볼드체인 큰 글씨 : 3:1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="#448845"
+            android:layout_marginBottom="16dp"
+            android:gravity="center">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:text="안녕하세요. (굵은 3:1)"
+                android:textColor="#000000"
+                android:textAlignment="center"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <!-- 크기가 작은 글씨 : 4.5:1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="#E7B3FF"
+            android:layout_marginBottom="16dp"
+            android:gravity="center">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="안녕하세요. (보통 4.5:1)"
+                android:textSize="12sp"
+                android:textColor="#000000"
+                android:textAlignment="center"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <!-- 콘텐츠(아이콘)와 배경색 : 3:1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:background="#FEE500">
+            <ImageView
+                android:id="@+id/image_square_pass_icon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_arrow_right"
+                android:contentDescription="화살표 아이콘"
+                android:focusable="true"
+                app:tint="#000000"/>
+        </LinearLayout>
+
+        <!-- 콘텐츠(상호작용 요소)와 배경색 : 3:1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:background="#3F5B1A">
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/customSwitchPass"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"
+                app:thumbTint="@color/switch_thumb_color_pass"
+                app:trackTint="@color/switch_track_color"/>
+        </LinearLayout>
+
+        <!-- 비활성화 된 버튼은 검사에서 제외 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="비활성 버튼(제외)"
+                android:enabled="false"/>
+        </LinearLayout>
+
+        <!-- 접근성 숨김 요소 사용한 버튼은 검사에서 제외 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="숨김 버튼(제외)"
+                android:importantForAccessibility="no"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center">
+
+
+    <!-- text, contentDescription 다른 경우  -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text = "링키지랩, 접근성팀 화이팅"
+        android:contentDescription="카카오 대체텍스트"/>
+
+
+    <!-- text는 없고 contentDescription만 있는 경우 -->
+<!--    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="카카오 대체텍스트"/>-->
+
+    <!-- 대체텍스트가 중복 들어간 경우 -->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="공유하기"
+        android:contentDescription="공유하기"/>
+
+    <!-- 대체텍스트에 유형정보가 들어간 경우 -->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="확인"
+        android:contentDescription="확인, 버튼"/>
+
+
+    <!-- 대체텍스트에 불필요한 단어 '이미지' 가 들어간 경우 -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_arrow_right"
+        android:contentDescription="롯데월드에서 공연을 하고 있는 배우 이미지"/>
+
+
+    <!-- 대체텍스트에 불필요한 단어 '아이콘' 가 들어간 경우 -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_arrow_right"
+        android:contentDescription="뒤로가기 아이콘"/>
+
+    <!-- 장식용 이미지의 대체텍스트가 숨김 처리되지 않은 경우 -->
+
+    <!-- 이미지에 대체텍스트가 제공되지 않은 경우 -->
+
+    <!-- 기능이나 목적을 알 수 없는 특수기호, 부호 등으로만 이루어진 대체텍스트가 제공된 경우 -->
+
+
+
+
+</LinearLayout>
