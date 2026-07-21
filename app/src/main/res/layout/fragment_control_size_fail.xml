@@ -9,13 +9,12 @@
 
     <!-- 24dp 정사각형 일반 버튼 -->
     <Button
-        android:id="@+id/button_square_fail"
+        android:id="@+id/button_24_size_fail"
         android:layout_width="24dp"
         android:layout_height="24dp"
         android:padding="0dp"
         android:text="버튼"
         android:textSize="10sp"
-
         android:insetTop="0dp"
         android:insetBottom="0dp"
         android:minHeight="0dp"
@@ -24,7 +23,7 @@
 
     <!-- 24dp 정사각형 아이콘 버튼 -->
     <ImageButton
-        android:id="@+id/image_button_square_fail"
+        android:id="@+id/imgButton_24_size_fail"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:scaleType="fitCenter"
@@ -36,8 +35,11 @@
 
 
     <LinearLayout
+        android:id="@+id/img_button_24_size_fail"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:contentDescription="좋아요"
+        android:focusable="true">
         <ImageView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

@@ -1,76 +1,220 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp"
-    android:gravity="center">
+    android:fillViewport="true">
 
-
-
-    <!-- text만 있는 경우 (이 경우, 리포팅 하지 않음) -->
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text = "링키지랩, 접근성팀 화이팅"/>
+        android:orientation="vertical"
+        android:padding="16dp">
 
-    <!-- text, contentDescription 같은 경우 -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text = "링키지랩, 접근성팀 화이팅"
-        android:contentDescription="링키지랩, 접근성팀 화이팅"/>
+        <!-- text만 있는 경우 (이 경우, 리포팅 하지 않음) -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:focusable="true"
+            android:text="링키지랩, 접근성팀 화이팅" />
 
-    <!-- 클릭 가능한 경우 1  -->
-    <TextView
-        android:id="@+id/clickableTextView1"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text = "클릭 가능한 첫번째 텍스트 입니다."
-        android:clickable="true"/>
+        <!-- text, contentDescription 같은 경우 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="링키지랩, 접근성팀 화이팅"
+            android:focusable="true"
+            android:text="링키지랩, 접근성팀 화이팅" />
 
-    <!-- 클릭 가능한 경우 1  -->
-    <TextView
-        android:id="@+id/clickableTextView2"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text = "클릭 가능한 두번째 텍스트 입니다."/>
+        <!-- 클릭 가능한 경우 1 : 클릭 속성을 xml 코드로 -->
+        <TextView
+            android:id="@+id/clickableTextView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:clickable="true"
+            android:text="클릭 가능한 첫번째 텍스트 입니다." />
+
+        <!-- 클릭 가능한 경우 2 : 클릭 속성과 유형정보를 코틀린 코드로 -->
+        <TextView
+            android:id="@+id/clickableTextView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="클릭 가능한 두번째 텍스트 입니다." />
+
+        <!-- 클릭 가능한 경우 3 : 클릭 속성을 코틀린 클릭리스너로 유형정보를 코틀린 코드로 -->
+        <TextView
+            android:id="@+id/clickableTextView3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="클릭 가능한 세번째 텍스트 입니다." />
+
+        <!-- 기본 버튼 -->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="확인" />
+
+        <!-- 이미지뷰, 레이아웃으로 만들어진 버튼 : 레이아웃에 대체텍스트 존재 -->
+        <LinearLayout
+            android:id="@+id/layout_button_48_alt_pass_layoutHasContentDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="좋아요"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_favorite_48dp" />
+        </LinearLayout>
+
+        <!-- 이미지뷰, 레이아웃으로 만들어진 버튼 : 이미지뷰에 대체텍스트 존재 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <ImageView
+                android:id="@+id/layout_button_48_alt_pass_imgviewHasContentDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="좋아요"
+                android:src="@drawable/ic_favorite_48dp"
+                android:focusable="true"/>
+        </LinearLayout>
 
 
-    <Button
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="확인"/>
+        <!-- 이미지뷰, 레이아웃으로 만들어진 아이콘과 텍스트가 함께 있는 버튼 -->
+        <LinearLayout
+            android:id="@+id/layout_button_withText_48_alt_pass"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="좋아요"
+            android:focusable="true"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_favorite_48dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="좋아요"
+                android:textAlignment="center" />
+
+        </LinearLayout>
+
+        <!-- 대체텍스트가 있는 이미지 버튼  -->
+        <ImageButton
+            android:id="@+id/imgBtnSetting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="설정"
+            android:src="@drawable/ic_settings_48dp"
+            app:tint="@color/black" />
 
 
-    <!-- 대체텍스탁 있는 이미지 버튼  -->
-    <ImageButton
-        android:id="@+id/image_button_square_pass"
-        android:layout_width="48dp"
-        android:layout_height="48dp"
-        android:padding="12dp"
-        android:scaleType="fitCenter"
-        android:src="@android:drawable/ic_menu_add"
-        android:contentDescription="추가"
-        android:background="?attr/colorPrimary"
-        app:tint="?attr/colorOnPrimary"
-        android:layout_marginBottom="24dp"/>
+        <!-- 대체텍스트가 있는 스위치 -->
+        <Switch
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- 대체텍스트가 있는 seekbar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <SeekBar
+                android:id="@+id/customSeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:max="100"
+                android:min="0"
+                android:progress="50" />
+        </LinearLayout>
+
+        <!-- 대체텍스트가 있는 체크박스 -->
+        <CheckBox
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- 대체텍스트가 있는 라디오버튼 -->
+        <RadioGroup
+            android:id="@+id/radioGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/radioBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </RadioGroup>
+
+        <!-- 대체텍스트가 있는 EditText -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/emailEditText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="example@domain.com"
+                android:imeOptions="actionNext"
+                android:inputType="textEmailAddress" />
+            <!-- android:labelFor="@id/emailLabel"  레이블과 연결 -->
+        </LinearLayout>
 
 
-    <!-- 대체텍스트가 있는 이미지  -->
-    <ImageView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:src="@drawable/ic_arrow_right"/>
-
-    <!-- 대체텍스트가 있는 스위치 -->
-    <Switch
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"/>
-
-
-    <!-- 장식용 이미지의 대체텍스트가 숨김 처리된 경우 -->
+        <!-- 대체텍스트가 있는 이미지  -->
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="누워서 마사지를 받고 있는 듀오"
+            android:src="@drawable/duo"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"/>
 
 
-</LinearLayout>
+        <!-- 장식용 이미지의 대체텍스트가 숨김 처리된 경우 -->
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/duo"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:importantForAccessibility="no" /> <!--  android:src="@drawable/duo" /-->
+
+
+        <!-- 이미지뷰인데 버튼인 경우 -->
+        <ImageView
+            android:id="@+id/imgViewBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/lotteworld"
+            android:contentDescription="롯데월드 홈페이지 바로가기"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter" />
+
+
+    </LinearLayout>
+</ScrollView>

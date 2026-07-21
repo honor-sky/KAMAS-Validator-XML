@@ -9,20 +9,23 @@
 
     <!-- 48dp ImageButton -->
     <ImageButton
-        android:id="@+id/image_button_square_pass"
+        android:id="@+id/imageButton_48_size_pass"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:src="@drawable/ic_favorite_48dp"
-        android:contentDescription="추가"
+        android:contentDescription="좋아요"
         android:background="@android:color/transparent"
         app:tint="@color/black"
         android:layout_marginBottom="48dp"/>
 
     <!-- 48dp 크기의 이미지뷰(아이콘)을 사용해 만든 버튼-->
     <LinearLayout
+        android:id="@+id/layout_button_48_size_pass"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="24dp">
+        android:layout_marginBottom="24dp"
+        android:contentDescription="좋아요"
+        android:focusable="true">
         <ImageView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -31,9 +34,12 @@
 
     <!-- 24dp 크기의 이미지뷰(아이콘)을 사용했지만 터치영역은 큰 버튼-->
     <LinearLayout
+        android:id="@+id/layout_button_24_size_pass"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:padding="24dp">
+        android:padding="24dp"
+        android:contentDescription="좋아요"
+        android:focusable="true">
     <ImageView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
